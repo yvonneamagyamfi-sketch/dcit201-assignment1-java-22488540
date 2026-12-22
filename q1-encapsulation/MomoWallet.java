@@ -79,5 +79,30 @@ public class MomoWallet{
         return true;
     }
 
+    public String getOwnerName(){
+        return ownerName;
+    }
+
+    public String getPhoneNumber(){
+        return phoneNumber;
+    }
+
+    public double getBalance(){
+        return balance;
+    }
+
+    public double getTransactionCount(){
+        return transactionCount;
+    }
+
+    public String getMaskedPhoneNumber(){
+        return "0" + "*******" + phoneNumber.substring(8);
+    }
+
+
+    @Override
+    public String toString(){
+        return ownerName + " (" + getMaskedPhoneNumber() + ") - Balance: GHS " + balance;
+    }
 
 }
